@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind",
+  "description": "AI-Powered Intelligent Document Management Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
